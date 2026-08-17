@@ -1,0 +1,4 @@
+# Bundle layer: name is the package, not a filesystem path.
+- insert:
+    - id: dsh-handoff
+      name: dsh-handoff

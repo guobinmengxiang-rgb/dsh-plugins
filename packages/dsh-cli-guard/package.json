@@ -1,0 +1,15 @@
+{
+  "name": "dsh-cli-guard",
+  "version": "0.1.0",
+  "description": "DSH plugin: check whether PATH dsh is official or the wrong PyPI binary. Do not pip the wrong dsh.",
+  "type": "module",
+  "main": "index.js",
+  "files": ["index.js", "cli.mjs", "cordis.patch.yml", "demo.mjs"],
+  "dsh": { "bundle": { "patch": "./cordis.patch.yml" } },
+  "keywords": ["dsh-plugin", "deepseek-harness", "cli"],
+  "license": "MIT",
+  "repository": { "type": "git", "url": "https://github.com/guobinmengxiang-rgb/dsh-plugins.git", "directory": "packages/dsh-cli-guard" },
+  "peerDependencies": {
+    "@deepseek-ai/dsh-tools": "^0.1.0-rc.6"
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "name": "dsh-handoff",
+  "version": "0.1.0",
+  "description": "DSH plugin: write bilingual HANDOFF.md for the next agent. Do not dump env or secrets.",
+  "type": "module",
+  "main": "index.js",
+  "files": ["index.js", "handoff.mjs", "cordis.patch.yml", "demo.mjs"],
+  "dsh": { "bundle": { "patch": "./cordis.patch.yml" } },
+  "keywords": ["dsh-plugin", "deepseek-harness", "handoff"],
+  "license": "MIT",
+  "repository": { "type": "git", "url": "https://github.com/guobinmengxiang-rgb/dsh-plugins.git", "directory": "packages/dsh-handoff" },
+  "peerDependencies": {
+    "@deepseek-ai/dsh-tools": "^0.1.0-rc.6"
+  }
+}
